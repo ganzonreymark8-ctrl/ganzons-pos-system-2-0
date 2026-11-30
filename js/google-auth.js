@@ -30,7 +30,7 @@
 // file, by storing it in localStorage under "pos_google_client_id".
 // ------------------------------------------------------------
 
-const GOOGLE_CLIENT_ID = 'YOUR_CLIENT_ID.apps.googleusercontent.com';
+const GOOGLE_CLIENT_ID = '238992492832-o0e6nivtrnlo3samq26sv7hp5um0duf8.apps.googleusercontent.com';
 
 const GOOGLE_USERINFO_URL = 'https://www.googleapis.com/oauth2/v3/userinfo';
 
